@@ -1,5 +1,27 @@
-# Object file
-*.o
+# Hasil kompilasi Java & Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
 
-# Ada Library Information
-*.ali
+# Berkas database SQLite pribadi (wajib diabaikan)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Konfigurasi IDE (IntelliJ IDEA, VS Code, Eclipse, NetBeans)
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/private/
+
+# Berkas sementara Sistem Operasi
+.DS_Store
+Thumbs.db
