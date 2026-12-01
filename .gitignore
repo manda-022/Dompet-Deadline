@@ -1,5 +1,8 @@
-# Hasil kompilasi Java & Maven
+# Hasil kompilasi Java, Maven, & build manual
 target/
+out/
+test-out/
+jar-build/
 *.class
 *.jar
 *.war
@@ -25,3 +28,5 @@ nbproject/private/
 # Berkas sementara Sistem Operasi
 .DS_Store
 Thumbs.db
+
+
