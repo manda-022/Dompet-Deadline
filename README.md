@@ -7,13 +7,13 @@ Mahasiswa sering kehabisan uang dan waktu di akhir bulan karena pengeluaran terk
 
 ## Tangkapan Layar / Demo
 ### Dashboard Utama
-(docs/dashboard.png)
+![Dashboard Utama Dompet Deadline](docs/Dashboard.png)
 
 ### Halaman Transaksi
-(docs/halamantransaksi.png)
+![Halaman Transaksi Dompet Deadline](docs/HalamanTransaksi.png)
 
 ### Halaman Tugas Kuliah
-(docs/halamantugasKuliah.png)
+![Halaman Tugas Kuliah Dompet Deadline](docs/HalamanTugasKuliah.png)
 
 ## Fitur Utama
 - **Manajemen Transaksi (CRUD & Sorting):** Mencatat pemasukan/pengeluaran, menambah kategori kustom, menautkan pengeluaran ke tugas, dan mengurutkan tabel berdasarkan kolom.
